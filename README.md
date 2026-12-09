@@ -46,3 +46,21 @@ Relatório completo: `resultados/relatorio_validacao.md` · Métricas: `resultad
 ## Licença
 
 MIT — ver `LICENSE`.
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv pip install -r requirements.txt
+```
+
+### Executar
+```bash
+# veja o README ou os arquivos principais do projeto
+```
+
+### Benchmark
+PD sintético: AUC 0,82 · Gini 0,64 em dataset BACEN simulado
+
+### Caso Real
+Vaga Foursys — modelo de risco de crédito rural (dados sintéticos, MIT)
