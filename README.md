@@ -47,20 +47,12 @@ Relatório completo: `resultados/relatorio_validacao.md` · Métricas: `resultad
 
 MIT — ver `LICENSE`.
 
-## Exemplos de Uso
+## Exemplos de uso
 
-### Instalação
 ```bash
 uv venv && uv pip install -r requirements.txt
+.venv/bin/python -m pytest -q
+PYTHONPATH=src .venv/bin/python -m agro_credit.executar
 ```
 
-### Executar
-```bash
-# veja o README ou os arquivos principais do projeto
-```
-
-### Benchmark
-PD sintético: AUC 0,82 · Gini 0,64 em dataset BACEN simulado
-
-### Caso Real
-Vaga Foursys — modelo de risco de crédito rural (dados sintéticos, MIT)
+A execução gera `resultados/relatorio_validacao.md` e `resultados/metricas.json`. Com seed 42: regressão logística de concessão com AUC 0,688, Gini 0,375 e KS 0,284 fora do tempo; modelo comportamental com AUC 0,721; PSI do score de 0,003 enquanto a inadimplência sobe de 4,5% para 6,5%. Todos os números vêm de dados sintéticos.
